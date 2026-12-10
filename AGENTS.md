@@ -17,7 +17,7 @@ Support mka-bootstrap and solution repos bootstrapped from it with clear governa
 1. `manifest/business-requirements.md`
 2. `manifest/personas.md`
 3. `docs/developer/architecture/knowledge-management.md`
-4. Active milestone on `ROADMAP.md`
+4. Active milestone: Notion project roadmap on `notion`; `ROADMAP.md` for the maintainer branch
 
 ## Skills routing
 
@@ -34,6 +34,7 @@ Support mka-bootstrap and solution repos bootstrapped from it with clear governa
 | Branch | Agent behavior |
 |--------|----------------|
 | `main` | Follow ROADMAP milestones for template work; do not run `./install.sh` except in tests |
+| `notion` | Develop the Notion solution; use its Notion project roadmap for active work, keep reconciliation manual, and do not publish to `install` |
 | `install` | Consumer install context; `./install.sh` is valid |
 | Solution repo | Follow solution ROADMAP; `project-bootstrap` remote for template updates |
 

@@ -171,9 +171,9 @@ Historical proposal from 2026-07-27 (numbering later followed execution phases, 
 
 - M-006 Reconcile MKA methodology baseline into bootstrap architecture docs.
 - M-007 Ingest pilot portfolio and define 4-6 week prototype milestone set.
-- M-008 Define PM/IM, Google Collaboration, and Meeting Secretary pilot acceptance contracts.
+- M-008 Define PM/IM and Meeting Secretary pilot acceptance contracts (adapted for the Notion branch).
 
-As executed: M-006 = Phase 1 import; M-007 = Phase 2 methodology; M-008–M-011 = pilots and synthesis; M-012 = Phase 4 close-out.
+As executed: M-006 = Phase 1 import; M-007 = Phase 2 methodology; M-008, M-010, and M-011 = pilots and synthesis; M-012 = Phase 4 close-out.
 
 ## Definition of Done for Reconciliation
 

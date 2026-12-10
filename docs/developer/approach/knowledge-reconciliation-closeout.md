@@ -4,11 +4,11 @@ Promoted from `docs/developer/phase4-reconciliation-closeout.md` at sprint close
 
 Governing stakeholder record: [missives/2026-07-27-mka-knowledge-reconciliation-plan.md](../../missives/2026-07-27-mka-knowledge-reconciliation-plan.md). Close-out missive: [missives/2026-09-16-knowledge-reconciliation-closeout.md](../../missives/2026-09-16-knowledge-reconciliation-closeout.md).
 
-This milestone **closed knowledge reconciliation**. It did not execute pilots M-008 through M-011.
+This milestone **closed knowledge reconciliation**. It did not execute pilots M-008, M-010, and M-011.
 
 ## Preconditions
 
-1. `feat/phase3-pilot-operationalization` is merged to `main` (commit `f38ae67` or successor). `origin/main` must include BR-006, BR-007, `manifest/pilot-acceptance-contracts.md`, and ROADMAP M-008 through M-011.
+1. `feat/phase3-pilot-operationalization` is merged to `main` (commit `f38ae67` or successor). `origin/main` must include BR-006, BR-007, `manifest/pilot-acceptance-contracts.md`, and ROADMAP M-008, M-010, and M-011.
 2. Work from `main` (or a branch based on that merge). Do not implement this spec on top of Phase 2-only `main`.
 3. Do not change bootstrap scripts, skill stubs, or the `main`/`install` branch model unless a later gated milestone says so.
 
@@ -18,7 +18,7 @@ This milestone **closed knowledge reconciliation**. It did not execute pilots M-
 |-----------|--------|----------------|
 | Phase 1 import (missives, Karsheft seeds, M-006) | Done | Move M-006 to Completed |
 | Phase 2 methodology boundaries (M-007) | Done | Move M-007 to Completed |
-| Phase 3 pilot contracts (M-008–M-011, BR-006/007) | Done as *contracts*; pilots themselves remain scoped | Leave M-008–M-011 in Scoping |
+| Phase 3 pilot contracts (M-008, M-010, and M-011, BR-006/007) | Done as *contracts*; pilots themselves remain scoped | Leave M-008, M-010, and M-011 in Scoping |
 | Mapping item 8: maintainer README framing | Done | Relationship to MKA on maintainer README only |
 | Mapping item 9: extract domain README wording into indexes | Dropped | Verbatim domain READMEs skipped; rationale in close-out missive |
 | Phase 4: freeze/archive standalone `mka` | Done | Freeze note on sibling `mka/README.md` |
@@ -99,7 +99,7 @@ Sprint close-out (v0.2.0) publishes via `scripts/publish-to-install.sh`. Before 
 
 ## Out of scope
 
-- Implementing pilot functions (M-008, M-009, M-010)
+- Implementing retained pilot functions (M-008, M-010)
 - Cross-pilot friction log and APT interface map (M-011)
 - Script, harness, or skill-stub behavior changes
 - Root merge of `mka` and `mka-bootstrap` histories

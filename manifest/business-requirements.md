@@ -32,9 +32,9 @@ The full consumer workflow (clone install → install.sh → solution repo) is v
 
 ## BR-006 Pilot acceptance contracts defined for MKA-first prototype window
 
-The three selected pilots (Product Manager & Implementation Manager, Google Collaboration Suite, Meeting Secretary) must each have explicit acceptance contracts that require both MKA artifact usage and APT packaging validation paths.
+The selected retained pilots (Product Manager & Implementation Manager and Meeting Secretary) must each have explicit acceptance contracts that require both MKA artifact usage and APT packaging validation paths.
 
-**Acceptance:** `manifest/pilot-acceptance-contracts.md` exists and defines required evidence fields for all three pilots.
+**Acceptance:** `manifest/pilot-acceptance-contracts.md` exists and defines required evidence fields for the selected retained pilots.
 
 ## BR-007 Cross-pilot synthesis and rollout recommendation published
 

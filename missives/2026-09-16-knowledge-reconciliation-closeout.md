@@ -9,7 +9,7 @@ Governing plan: [2026-07-27-mka-knowledge-reconciliation-plan.md](2026-07-27-mka
 - Canonical execution home for the current prototype window is **mka-bootstrap**, not standalone `mka`.
 - Repos stay separate. Knowledge moves into bootstrap. Do not merge git histories.
 - Do not change installer scripts or the `main`/`install` overlay model in this pass.
-- Phase 3 (`feat/phase3-pilot-operationalization`, merged as `0dd8e13`) is complete as *contracts*. Pilots M-008–M-011 remain scoped work.
+- Phase 3 (`feat/phase3-pilot-operationalization`, merged as `0dd8e13`) is complete as *contracts*. Pilots M-008, M-010, and M-011 remain scoped work.
 - Standalone `mka` is **frozen**: archive of the 2026-07-27 extraction. Do not push it to GitHub as a competing canonical home in this window.
 - Karsheft pointer is out of this milestone.
 
@@ -50,7 +50,7 @@ Existing solution stubs remain the Q3 kit. Added `docs/developer/references/temp
 |-------|--------|
 | 1 Import | Done |
 | 2 Methodology | Done |
-| 3 Pilot contracts | Done; M-008–M-011 remain scoped |
+| 3 Pilot contracts | Done; M-008, M-010, and M-011 remain scoped |
 | 4 Close-out | Done in M-012 |
 
 Definition of Done for reconciliation: high-value knowledge is merged, archived, or dropped with rationale; mka-bootstrap remains installable; ROADMAP still holds pilot-executable milestones; canonical home is this repository.

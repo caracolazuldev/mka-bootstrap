@@ -56,16 +56,6 @@ Done when:
 - A prototype package descriptor and dependency note exists for internal containerized installation.
 - Validation evidence is logged in `missives/`.
 
-## M-009 Pilot Beta: Google Collaboration Suite (Docs/Sheets/Slides/Drive/Calendar/Tasks)
-
-Operationalize collaborative tooling contexts for human-agent workflows across Google collaboration surfaces, using markdown-sync utilities as implementation foundations.
-
-Done when:
-- A pilot acceptance contract is documented in `manifest/pilot-acceptance-contracts.md`.
-- Capability boundaries and workflow context model are documented and testable.
-- At least one collaboration capability bundle is prepared for package-style installation and internal testing.
-- Validation evidence is logged in `missives/`.
-
 ## M-010 Pilot Gamma: Meeting Secretary Function
 
 Operationalize a narrowly scoped meeting secretary function that captures concise outcomes and converts discussions into actionable project artifacts.

@@ -8,6 +8,10 @@ On branch `main` (mka-bootstrap maintainer context):
 - Never run `./install.sh` except via `scripts/test/run-local-harness.sh`
 - Use `publish-to-install.sh` to update the consumer `install` branch
 
+On branch `notion` (Notion solution context):
+- Use the Notion project roadmap for active delivery
+- Reconcile Git and Notion manually; do not run install or publish workflows for this branch
+
 On branch `install` (consumer context):
 - `./install.sh` is the primary entry point
 - README is the consumer install guide, not the maintainer product README

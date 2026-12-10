@@ -1,5 +1,7 @@
 # 2026-07-27 Pilot Project Portfolio
 
+> Notion-branch adaptation: this historical portfolio has been narrowed to the pilots retained in this branch; the original remains in the base branch history.
+
 ## Purpose
 
 Define the initial pilot projects that will validate both MKA and APT packaging prototypes during the current 4-6 week internal-collaboration window.
@@ -32,26 +34,7 @@ Implement an agentic capability that applies MKA to product governance and imple
 - Package the function definitions and supporting docs as an internal prototype package.
 - Test install/use in a containerized project workspace.
 
-## Pilot 2: Google Collaboration Suite (Docs/Sheets/Slides/Drive/Calendar/Tasks)
-
-### Scope
-Build agent collaboration contexts and capabilities for Google collaborative tools, using existing *-markdown-sync utilities in Lab as implementation foundations.
-
-### Primary Validation Targets
-- Agents can produce and consume collaboration artifacts consistently.
-- Human-agent handoff is traceable through MKA artifacts.
-- Collaboration workflows can be normalized across document and scheduling tools.
-
-### Prototype Outputs
-- Context model for Google collaboration operations (documenting objects, permissions assumptions, workflow events).
-- Initial capability list and boundary conditions for agent actions.
-- Prototype workflow mappings using markdown-sync and gtask-markdown-sync utilities.
-
-### APT Packaging Validation
-- Package at least one collaboration capability bundle with clear dependency metadata.
-- Validate reproducible setup in internal test environment.
-
-## Pilot 3: Meeting Secretary Function
+## Pilot 2: Meeting Secretary Function
 
 ### Scope
 Deliver a narrowly scoped attendant function for meeting facilitation support and outcome-focused notes capture.

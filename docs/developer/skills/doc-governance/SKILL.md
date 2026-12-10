@@ -1,9 +1,11 @@
 ---
 name: doc-governance
-description: Maintains documentation taxonomy and layer placement. Use when creating or editing manifest, approach, architecture, user, or admin docs.
+description: Classifies and maintains governed project knowledge. Use when creating or editing manifest, architecture, approach, user, or operations documentation in Git or Notion.
 ---
 
 # Doc Governance
+
+For a Notion project, follow the portable contract and Notion adapter below; repository file paths, shell commands, and Git publishing instructions apply only to their stated Git contexts.
 
 ## Use when
 
@@ -27,3 +29,11 @@ description: Maintains documentation taxonomy and layer placement. Use when crea
 - Do not duplicate user documentation in admin or developer docs — link instead.
 - Epics belong in `manifest/Deep-Backlog.md`, not ROADMAP `##` slots.
 - Keep milestone bodies on ROADMAP short; link full specs to `docs/developer/`.
+
+## Portable contract
+
+Inputs: project identity, target content, governing manifest, architecture, and approach. Output: a correctly classified change with source links and updated index. Stop when the project, authority, or permissions are unclear; do not interpret inaccessible content as blank.
+
+## Notion adapter
+
+Read the relevant project pages and the current target before editing. Map content to the existing manifest, architecture, approach, working, user, or operations page; use stable page links and update the project index. Preserve existing blocks and human content. Link to the authoritative user page instead of duplicating shared guidance. Escalate contradictory sources. If only a related index is inaccessible, proceed with an independently authorized target edit only when the index is not required to establish authority, placement, or safety; report the missing link, owner if known, and follow-up without claiming full reconciliation. Otherwise stop and ask. A Notion edit does not run repository validation; record which checks actually ran.

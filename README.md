@@ -2,6 +2,10 @@
 
 A **solution-independent governance template** for software projects. mka-bootstrap provides documentation taxonomy, milestone workflow, cross-platform agent skills, and deterministic bootstrap scripts for any technology stack.
 
+## Notion branch
+
+This branch develops the Notion MKA toolkit as a parallel solution. The operational roadmap and project records live in Notion; this branch holds reusable template artifacts. Changes are reconciled manually. Platform-agnostic skills and agent designs should be shared where practical; platform-specific solutions may diverge. The consumer `install` publishing workflow is not run from this branch. See [Notion branch boundaries](docs/developer/approach/notion-branch-boundaries.md).
+
 ## Who this repo is for
 
 | Audience | Branch | What to do |

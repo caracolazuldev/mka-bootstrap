@@ -5,6 +5,7 @@ Workflow bridges from manifest requirements to implementation. Architecture stay
 | File | Purpose |
 |------|---------|
 | [milestone-workflow.md](milestone-workflow.md) | Scope → implement → accept → close out |
+| [notion-branch-boundaries.md](notion-branch-boundaries.md) | Notion branch authority, portability, and manual reconciliation |
 | [working-doc-promotion.md](working-doc-promotion.md) | Graduate `docs/developer/` working specs |
 | [local-test-harness.md](local-test-harness.md) | Offline install/publish validation |
 | [knowledge-reconciliation-closeout.md](knowledge-reconciliation-closeout.md) | M-012 close-out (v0.2.0) |
