@@ -26,4 +26,4 @@ In MKA terms, Manifest is the governance contract and includes or references the
 | [personas.md](personas.md) | Maintainer and consumer personas |
 | [roadmap-processes.md](roadmap-processes.md) | Sprint cadence and release workflow |
 | [glossary.md](glossary.md) | Shared terms |
-| [Deep-Backlog.md](Deep-Backlog.md) | Epics and future themes (not ROADMAP `##` slots) |
+| [Deep-Backlog.md](Deep-Backlog.md) | Unscoped ideas and future themes (not ROADMAP milestone headings) |

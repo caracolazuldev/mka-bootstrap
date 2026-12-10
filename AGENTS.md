@@ -59,7 +59,7 @@ Stage markers are `# ── Stage ──` dividers. Milestones (`## M-###`) belo
 
 Order top-to-bottom: Completed → Acceptance → Quality Assurance → In Progress → Sprint → Scoping.
 
-Epics live in `manifest/Deep-Backlog.md` — never as ROADMAP `##` headings.
+Reserve repository ROADMAP `##` headings for `M-###` milestones; capture future themes and unscoped ideas in `manifest/Deep-Backlog.md` as appropriate. This branch does not define an Epic type.
 
 ## Neutrality rule
 

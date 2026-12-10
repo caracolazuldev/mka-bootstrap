@@ -1,6 +1,10 @@
 # Deep Backlog
 
-Epics and future themes live here. Promote work to ROADMAP.md as scoped M-### milestones — never as raw epics in ROADMAP `##` slots.
+Unscoped ideas and future themes live here as appropriate. Repository ROADMAP `##` headings are reserved for M-### milestones; milestone details can be refined during Scoping.
+
+## Explore whether an Epic concept is useful
+
+Investigate whether workstreams and milestones leave an unmet coordination or significance need. Define the problem before adopting a term or schema. A critical milestone that may or may not link to other milestones is one possibility; compare alternatives, including no Epic concept. This idea is not an adopted definition or workflow.
 
 ## Future themes
 

@@ -27,7 +27,7 @@ For a Notion project, follow the portable contract and Notion adapter below; rep
 ## Guardrails
 
 - Do not duplicate user documentation in admin or developer docs — link instead.
-- Epics belong in `manifest/Deep-Backlog.md`, not ROADMAP `##` slots.
+- Keep future themes and unscoped ideas in `manifest/Deep-Backlog.md` as appropriate; repository ROADMAP `##` headings identify milestones.
 - Keep milestone bodies on ROADMAP short; link full specs to `docs/developer/`.
 
 ## Portable contract

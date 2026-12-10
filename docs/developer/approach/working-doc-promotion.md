@@ -32,5 +32,5 @@ Use kebab-case filenames. Prefer descriptive names over ticket IDs in filenames.
 
 - Leaving stale working copies after promotion
 - Adding a `Drafting/` (or similar) root folder
-- Putting epics directly on ROADMAP as `##` headings
+- Using ROADMAP `##` headings for entries other than M-### milestones
 - Duplicating user documentation in admin docs
