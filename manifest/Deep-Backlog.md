@@ -2,9 +2,9 @@
 
 Unscoped ideas and future themes live here as appropriate. Repository ROADMAP `##` headings are reserved for M-### milestones; milestone details can be refined during Scoping.
 
-## Explore whether an Epic concept is useful
+## Explore structured roadmap context
 
-Investigate whether workstreams and milestones leave an unmet coordination or significance need. Define the problem before adopting a term or schema. A critical milestone that may or may not link to other milestones is one possibility; compare alternatives, including no Epic concept. This idea is not an adopted definition or workflow.
+Roadmaps can interleave informational no-op epic, deadline, and meta-milestone markers with milestones. Explore whether structured links, visualization, or a more specific Epic definition would solve an actual problem, including whether a critical milestone with optional links should be modeled separately. This exploration is not an adopted schema or workflow.
 
 ## Future themes
 
